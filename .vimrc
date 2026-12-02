@@ -252,10 +252,10 @@ let g:lightline = {
     \ }
 
 " vim-lsp
-if executable('pyright-langserver')
+if executable('ty')
     au User lsp_setup call lsp#register_server({
-        \ 'name': 'pyright',
-        \ 'cmd': {server_info->['pyright-langserver', '--stdio']},
+        \ 'name': 'ty',
+        \ 'cmd': {server_info->['ty', 'server']},
         \ 'allowlist': ['python'],
         \ })
 endif

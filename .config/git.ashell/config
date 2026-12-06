@@ -1,7 +1,7 @@
 [user]
     name = Kenta Kubo
     email = 601636+kkebo@users.noreply.github.com
-    identityFile = id_ed25519
+    identityFile = id_rsa
 [init]
     defaultBranch = main
 [push]

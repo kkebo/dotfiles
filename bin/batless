@@ -1,2 +1,2 @@
 #!/bin/sh
-bat -pflman $3 | less -R $1 $2
+bat -pflman $3 | less -FRX $1 $2

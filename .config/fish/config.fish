@@ -1,5 +1,6 @@
 umask 022
 set -x LANG en_US.UTF-8
+set -x LESS 'FRX --mouse'
 
 set -g fish_greeting
 

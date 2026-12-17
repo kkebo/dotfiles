@@ -112,7 +112,7 @@ let g:vim_json_conceal = 0
 let g:markdown_syntax_conceal = 0
 
 " vim-code-dark
-if has('termguicolors') && ($TERM =~ ".*256col.*" || $TERM == "alacritty")
+if has('termguicolors') && ($TERM =~ ".*256col.*" || $TERM == "alacritty" || $TERM == "xterm-ghostty" || $TERM == "xterm-rex")
     set termguicolors
 
     let g:codedark_modern=1

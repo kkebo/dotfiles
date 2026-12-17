@@ -16,6 +16,8 @@ function fish_user_key_bindings
     bind ctrl-backspace backward-kill-token
     bind alt-delete kill-word
     bind ctrl-delete kill-token
+
+    bind \cd delete-char
 end
 
 fish_add_path -maP /usr/local/bin /usr/local/sbin /usr/bin /usr/sbin /bin /sbin
